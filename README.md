@@ -48,7 +48,8 @@ El sistema cuenta con una aplicacion de consola interactiva, una Web API REST en
 │   ├── schema.sql                            # DDL: Tablas, restricciones, indices, vistas y funciones
 │   └── seed.sql                              # DML: Datos iniciales de prueba
 ├── docs/                                     # Diagramas UML y arquitectura en formato Draw.io
-│   ├── Cooperativa-El-Progreso.drawio        # Archivo maestro Draw.io (7 paginas en pestañas)
+│   ├── Cooperativa-El-Progreso.drawio        # Archivo maestro Draw.io (8 paginas en pestañas)
+│   ├── Diagrama-Entidad-Relacion.drawio      # Diagrama Entidad-Relacion (DER/ERD) de base de datos
 │   ├── Diagrama-Casos-De-Uso.drawio          # Casos de uso (Cajero, Gerente, API TRM)
 │   ├── Diagrama-Secuencia.drawio             # Flujo de retiro con comision y validacion de saldo
 │   ├── Diagrama-Actividad.drawio             # Diagrama de actividad y bifurcaciones de negocio

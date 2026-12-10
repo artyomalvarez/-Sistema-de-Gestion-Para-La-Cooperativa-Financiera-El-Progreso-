@@ -11,7 +11,7 @@ All notable changes to this project will be documented in this file.
   - Added [`database/schema.sql`](database/schema.sql) with DDL tables, foreign key constraints (`ON DELETE RESTRICT`), indexes, analytical views, and stored function for withdrawal business rules.
   - Added [`database/seed.sql`](database/seed.sql) with initial roles, users, associates, and sample transaction data.
 - **UML & Architecture**:
-  - Added Draw.io diagram files in [`docs/`](docs/) including [`Cooperativa-El-Progreso.drawio`](docs/Cooperativa-El-Progreso.drawio) (7-page master file), Use Case Diagram, Sequence Diagram, and Activity Diagram.
+  - Added Draw.io diagram files in [`docs/`](docs/) including [`Cooperativa-El-Progreso.drawio`](docs/Cooperativa-El-Progreso.drawio) (8-page master file), [`Diagrama-Entidad-Relacion.drawio`](docs/Diagrama-Entidad-Relacion.drawio) (Entity-Relationship Diagram), Use Case Diagram, Sequence Diagram, and Activity Diagram.
 
 ### Changed
 - **Documentation**:
